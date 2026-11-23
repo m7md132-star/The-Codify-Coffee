@@ -611,7 +611,9 @@ header {
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  transition: transform 0.6s ease, box-shadow 0.6s ease;
+  transition:
+    transform 0.6s ease,
+    box-shadow 0.6s ease;
 }
 .card h3 {
   color: #120701;
@@ -740,9 +742,9 @@ header {
 }
 .card-row .card:hover {
   transform: scale(1.05);
-  box-shadow: 0 20px 40px rgba(18, 7, 1,0.25);
+  box-shadow: 0 20px 40px rgba(18, 7, 1, 0.25);
   z-index: 2;
 }
-.card-row .card:hover img{
+.card-row .card:hover img {
   transform: translateX(-50%) translateY(-10px) scale(1.15);
 }
